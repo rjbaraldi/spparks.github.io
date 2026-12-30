@@ -7,7 +7,7 @@ Open-Source Distribution :h3
 
 SPPARKS comes with no warranty of any kind.  As each source file
 states in its header, it is a copyrighted code that is distributed
-free-of-charge, under the terms of the "GNU Public License"_gnu (GPL),
+free-of-charge, under the terms of the "GNU Public License"_https://www.gnu.org/licenses/gpl.html (GPL),
 or sometimes by request under the terms of the "GNU Lesser General
 Public License (LGPL).  This is often referred to as open-source
 distribution - see "www.gnu.org"_gnuorg or
@@ -40,7 +40,7 @@ remain part of the code.
 
 In the spirit of an open-source code, these are various ways you can
 contribute to making SPPARKS better.  You can send email to the
-"authors"_thanks.html on any of these items.
+"authors"_authors.html on any of these items.
 
 If you write/add a new feature to the code, let us know and we can
 include it in the general distribution.  :ulb,l
