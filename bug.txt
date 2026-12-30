@@ -250,8 +250,8 @@ their functionality was replaced and enhanced with these 5 commands.
 
 A new AM application was added, and the potts/additive app was enhanced:
 
-"app_style potts/am/path/test"_doc/app_potts_am_path_test.html
-"app_style potts/additive"_doc/app_potts_additive.html :ul
+"app_style potts/am/path/gen"_doc/app_potts_am_path_gen.html
+"app_style potts/additive"_doc/app_am_ellipsoid.html :ul
 
 A new I/O system oriented towards additive manufacturing, called the
 Stitch library, is included in this release.  The Stitch library reads
@@ -309,7 +309,7 @@ This patch contains a new "app_style
 potts/strain/pin"_doc/app_potts_strain_pin.html command written by
 John Mitchell (Sandia).
 
-Also a new "app_style potts/additive"_doc/app_potts_additive.html
+Also a new "app_style potts/additive"_doc/app_am_ellipsoid.html
 command written by by Theron Rodgers and John Mitchell (Sandia).  It
 can perform some sophisticated simulations of an additive
 manufacturing (AM) process where a laser beam (heat source) is
@@ -318,8 +318,8 @@ uses several new commands:
 
 "am_cartesian_layer"_doc/am_cartesian_layer.html
 "am_pass"_doc/am_pass.html
-"am_pattern"_doc/am_pattern.html
-"am_transverse_pass"_doc/am_transverse_pass.html :ul
+am_pattern
+am_transverse_pass :ul
 
 to specify the AM process.
 
@@ -349,7 +349,7 @@ The new "dump sites"_doc/dump.html style and
 can be used directly by the read_sites command to continue or restart
 a previous simulation.
 
-The new "dump vtk"_dump.html style makes it easier to directly
+The new "dump vtk"_doc/dump.html style makes it easier to directly
 visualize some kinds of SPPARKS output directly in VTK-compatible
 visulizers, like "ParaView"_http://www.paraview.org.
 
@@ -428,7 +428,7 @@ Jul 2016 version.
 [19 Jul 2016]
 
 Fixed a bug with processing args for the "app_style
-potts/grad"_doc/app_potts_gran.html command.
+potts/grad"_doc/app_potts_grad.html command.
 
 This is the "list of changed files"_patches/files.19Jul16.txt from the 26
 Feb 2016 version.
@@ -482,7 +482,7 @@ Dec 2015 version.
 
 Eric Homer (BYU) and Veena Tikare (Sandia) have written and added a
 new hybrid Cahn-Hilliard phase-field plus Potts model as a new
-"app_style potts/pfm"_doc/app_potts_pfm.html command for SPPARKS.  It
+"app_style potts/pfm"_doc/app_phasefield_potts.html command for SPPARKS.  It
 can be used to efficiently simulate grain growth in a two-phase system
 controlled by diffusion.
 
@@ -984,7 +984,7 @@ command, so that sites can be created within a geometric region.
 
 Also converted some counters to 64-bit integers to avoid overflow.
 
-This is the "list of changed files"_patches/files.21Mar11.txt from the 16
+This is the list of changed files from the 16
 Sept 2010 version.
 
 :line
@@ -1134,7 +1134,7 @@ Greg Wagner (Sandia) found a memory bug with the way event lists are
 cleared between runs, that affected a few of the applications that
 maintain these lists.  This update fixes it.
 
-This is the "list of changed files"_patches/files.17Feb10.txt from the 16
+This is the list of changed files from the 16
 Feb 2010 version.
 
 :line
@@ -1291,7 +1291,7 @@ Schwoebel hops in "app_style diffusion"_doc/app_diffusion.html
 "undump"_doc/undump.html :ul
 
 Descriptions of all these enhancements and other bug fixes can be
-viewed on "this page"_bug.13Apr09.html.
+viewed on this page.
 
 :line
 

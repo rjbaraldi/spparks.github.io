@@ -48,7 +48,7 @@ created by the raster pattern is specified elsewhere
 ("region"_region.html) using {region box} in the standard way.
 
 The {pass_id p_id} specified must reference an "am
-pass"_pass_am_pass.html from earlier in the input script.
+pass"_am_pass.html from earlier in the input script.
 
 The build layer {thickness} is specified in units of sites.
 

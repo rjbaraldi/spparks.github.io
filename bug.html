@@ -252,8 +252,8 @@ their functionality was replaced and enhanced with these 5 commands.
 </P>
 <P>A new AM application was added, and the potts/additive app was enhanced:
 </P>
-<UL><LI><A HREF = "doc/app_potts_am_path_test.html">app_style potts/am/path/test</A>
-<LI><A HREF = "doc/app_potts_additive.html">app_style potts/additive</A> 
+<UL><LI><A HREF = "doc/app_potts_am_path_gen.html">app_style potts/am/path/gen</A>
+<LI><A HREF = "doc/app_am_ellipsoid.html">app_style potts/additive</A>
 </UL>
 <P>A new I/O system oriented towards additive manufacturing, called the
 Stitch library, is included in this release.  The Stitch library reads
@@ -311,7 +311,7 @@ May 2017 version.
 potts/strain/pin</A> command written by
 John Mitchell (Sandia).
 </P>
-<P>Also a new <A HREF = "doc/app_potts_additive.html">app_style potts/additive</A>
+<P>Also a new <A HREF = "doc/app_am_ellipsoid.html">app_style potts/additive</A>
 command written by by Theron Rodgers and John Mitchell (Sandia).  It
 can perform some sophisticated simulations of an additive
 manufacturing (AM) process where a laser beam (heat source) is
@@ -320,8 +320,8 @@ uses several new commands:
 </P>
 <UL><LI><A HREF = "doc/am_cartesian_layer.html">am_cartesian_layer</A>
 <LI><A HREF = "doc/am_pass.html">am_pass</A>
-<LI><A HREF = "doc/am_pattern.html">am_pattern</A>
-<LI><A HREF = "doc/am_transverse_pass.html">am_transverse_pass</A> 
+<LI>am_pattern
+<LI>am_transverse_pass
 </UL>
 <P>to specify the AM process.
 </P>
@@ -351,7 +351,7 @@ other choices besides 1 (huge) output file or P files.
 can be used directly by the read_sites command to continue or restart
 a previous simulation.
 </P>
-<P>The new <A HREF = "dump.html">dump vtk</A> style makes it easier to directly
+<P>The new <A HREF = "doc/dump.html">dump vtk</A> style makes it easier to directly
 visualize some kinds of SPPARKS output directly in VTK-compatible
 visulizers, like <A HREF = "http://www.paraview.org">ParaView</A>.
 </P>
@@ -429,7 +429,7 @@ Jul 2016 version.
 
 <P><B>19 Jul 2016</B>
 </P>
-<P>Fixed a bug with processing args for the <A HREF = "doc/app_potts_gran.html">app_style
+<P>Fixed a bug with processing args for the <A HREF = "doc/app_potts_grad.html">app_style
 potts/grad</A> command.
 </P>
 <P>This is the <A HREF = "patches/files.19Jul16.txt">list of changed files</A> from the 26
@@ -484,7 +484,7 @@ Dec 2015 version.
 </P>
 <P>Eric Homer (BYU) and Veena Tikare (Sandia) have written and added a
 new hybrid Cahn-Hilliard phase-field plus Potts model as a new
-<A HREF = "doc/app_potts_pfm.html">app_style potts/pfm</A> command for SPPARKS.  It
+<A HREF = "doc/app_phasefield_potts.html">app_style potts/pfm</A> command for SPPARKS.  It
 can be used to efficiently simulate grain growth in a two-phase system
 controlled by diffusion.
 </P>
@@ -986,7 +986,7 @@ command, so that sites can be created within a geometric region.
 </P>
 <P>Also converted some counters to 64-bit integers to avoid overflow.
 </P>
-<P>This is the <A HREF = "patches/files.21Mar11.txt">list of changed files</A> from the 16
+<P>This is the list of changed files from the 16
 Sept 2010 version.
 </P>
 <HR>
@@ -1136,7 +1136,7 @@ Feb 2010 version.
 cleared between runs, that affected a few of the applications that
 maintain these lists.  This update fixes it.
 </P>
-<P>This is the <A HREF = "patches/files.17Feb10.txt">list of changed files</A> from the 16
+<P>This is the list of changed files from the 16
 Feb 2010 version.
 </P>
 <HR>
@@ -1293,7 +1293,7 @@ in parentheses:
 <LI><A HREF = "doc/undump.html">undump</A> 
 </UL>
 <P>Descriptions of all these enhancements and other bug fixes can be
-viewed on <A HREF = "bug.13Apr09.html">this page</A>.
+viewed on this page.
 </P>
 <HR>
 
